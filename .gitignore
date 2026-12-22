@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Copies of the organiser's files (© MIUT) stay local – the page links to the originals on miutmadeira.com.
+# official/miut_mymaps.kml is downloaded by tools/fetch_course.py.
+official/*.kml
+official/*.webp
+official/**/*.png
+official/**/*.jpg
+
+# empty helper file; image not part of the page (copyrighted TV still)
+/miut
+/images.jpg
+
+# local copy of the repository content, written by tools/export_upload.py
+/upload/
